@@ -1,6 +1,6 @@
-# macOS Sequoia Theme
+# Modern Web Style Base Theme
 
-Modern, elegant ve kullanışlı bir UI component kütüphanesi. macOS Sequoia tasarım dilinden ilham alınarak oluşturulmuştur.
+Modern, elegant ve kullanışlı bir UI component kütüphanesi. Modern Web Style Base tasarım dilinden ilham alınarak oluşturulmuştur.
 
 ## 🚀 Özellikler
 
@@ -16,8 +16,8 @@ Modern, elegant ve kullanışlı bir UI component kütüphanesi. macOS Sequoia t
 
 ### 1. Dosyaları İndirin
 ```
-macos-sequoia-theme.css    (CSS dosyası)
-macos-sequoia-theme.js     (JavaScript dosyası)
+modern-web-style-base.css    (CSS dosyası)
+modern-web-style-base.js     (JavaScript dosyası)
 ```
 
 ### 2. HTML'nize Dahil Edin
@@ -28,12 +28,12 @@ macos-sequoia-theme.js     (JavaScript dosyası)
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Website</title>
-    <link rel="stylesheet" href="macos-sequoia-theme.css">
+    <link rel="stylesheet" href="modern-web-style-base.css">
 </head>
 <body>
     <!-- İçeriğiniz -->
     
-    <script src="macos-sequoia-theme.js"></script>
+    <script src="modern-web-style-base.js"></script>
 </body>
 </html>
 ```
@@ -372,4 +372,4 @@ Sorularınız için:
 
 ---
 
-**macOS Sequoia Theme** ile modern ve şık web siteleri oluşturun! 🚀
+**Modern Web Style Base Theme** ile modern ve şık web siteleri oluşturun! 🚀
